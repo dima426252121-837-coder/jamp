@@ -1,0 +1,6 @@
+{
+  "name": "Футбол Легенд: Роналду vs Месси",
+  "description": "Выбери Роналду или Месси в качестве главного героя! Интерактивный футбол: пенальти, штрафные, бесконечный дриблинг, прокачка навыков и комментарии.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
